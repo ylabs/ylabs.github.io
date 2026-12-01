@@ -83,14 +83,6 @@ h3 { font-size: clamp(21px, 1.9vw, 26px); font-weight: 400; line-height: 1.2; le
 .sheet div { display: flex; justify-content: space-between; gap: 16px; padding: 9px 0; border-bottom: 1px solid var(--rule); }
 .sheet span:last-child { color: var(--ink); text-align: right; }
 
-.people { padding-block: 96px 72px; }
-.people h2 { margin-bottom: 32px; }
-.person { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px 64px; border-top: 1px solid var(--rule); padding-top: 28px; }
-.person .role { font-family: var(--mono); font-size: 12px; color: var(--dim); margin: 0 0 14px; }
-.person p { margin: 0 0 16px; color: #d9dcda; max-width: 58ch; font-size: 14px; }
-.person ul { list-style: none; margin: 0; padding: 0; font-family: var(--mono); font-size: 12px; color: var(--dim); }
-.person li { padding: 8px 0; border-bottom: 1px solid var(--rule); display: flex; justify-content: space-between; gap: 12px; }
-.person li span:last-child { color: var(--ink); }
 
 /* Closing horizon */
 .close .sky { transform: scaleY(-1); animation: none; }
@@ -125,7 +117,6 @@ h3 { font-size: clamp(21px, 1.9vw, 26px); font-weight: 400; line-height: 1.2; le
       <nav aria-label="Main">
         <a href="#evals">evaluations</a>
         <a href="#sectors">sectors</a>
-        <a class="opt" href="#founder">founder</a>
         <a href="#contact">contact</a>
       </nav>
     </div>
@@ -192,27 +183,6 @@ h3 { font-size: clamp(21px, 1.9vw, 26px); font-weight: 400; line-height: 1.2; le
     </div>
   </section>
 
-  <section class="gutter" id="founder" aria-labelledby="founder-h">
-    <div class="wrap people">
-      <h2 id="founder-h">Founder</h2>
-      <div class="person">
-        <div>
-          <p class="role">founder &amp; principal</p>
-          <h3>David Yoon</h3>
-        </div>
-        <div>
-          <p>Engineer and founding CTO of Samasource, where he built one of the first human-in-the-loop data platforms for machine learning. He has led engineering at FWD.us, Antara Health and Cityblock Health, helped found U.S. Digital Response, and now advises UNDP and the African Development Bank on AI.</p>
-          <ul>
-            <li><span>CTO</span><span>Samasource</span></li>
-            <li><span>Head of engineering</span><span>FWD.us · Antara Health</span></li>
-            <li><span>Director of engineering</span><span>Cityblock Health, 2021</span></li>
-            <li><span>Lecturer</span><span>UC Berkeley Haas, 2017–2021</span></li>
-            <li><span>AI adviser</span><span>UNDP · African Development Bank</span></li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
 </main>
 
 <footer class="horizon close" id="contact">
