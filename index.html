@@ -6,13 +6,13 @@ layout: null
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Ylab — Building AI-native organizations</title>
-<meta name="description" content="Ylab is an applied AI company. We redesign how critical work gets done, then build and run the AI systems that do it, starting with healthcare.">
+<title>Ylab — Applied AI for regulated industries</title>
+<meta name="description" content="Ylab gets AI into production inside regulated organizations. We work in your environment, measure the result against your baseline, and leave your team running it.">
 <link rel="canonical" href="https://ylab.co/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ylab.co/">
-<meta property="og:title" content="Ylab — Building AI-native organizations">
-<meta property="og:description" content="Ylab is an applied AI company. We redesign how critical work gets done, then build and run the AI systems that do it, starting with healthcare.">
+<meta property="og:title" content="Ylab — Applied AI for regulated industries">
+<meta property="og:description" content="Ylab gets AI into production inside regulated organizations. We work in your environment, measure the result against your baseline, and leave your team running it.">
 <meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#000000">
 {% include favicon.html %}
@@ -84,6 +84,7 @@ h3 { font-size: clamp(21px, 1.9vw, 26px); font-weight: 400; line-height: 1.2; le
 .item { border-top: 1px solid var(--rule); padding: 20px 0 28px; }
 .item p { margin: 8px 0 0; max-width: 50ch; color: #d9dcda; font-size: 14px; }
 .item .n { font-family: var(--mono); font-size: 12px; color: var(--faint); display: block; margin-bottom: 8px; }
+.fee { margin: 22px 0 0; font-family: var(--mono); font-size: 12px; color: var(--dim); }
 .sheet { margin-top: 18px; font-family: var(--mono); font-size: 12px; color: var(--dim); border-top: 1px solid var(--rule); }
 .sheet div { display: flex; justify-content: space-between; gap: 16px; padding: 9px 0; border-bottom: 1px solid var(--rule); }
 .sheet span:last-child { color: var(--ink); text-align: right; }
@@ -122,16 +123,17 @@ h3 { font-size: clamp(21px, 1.9vw, 26px); font-weight: 400; line-height: 1.2; le
     <div class="top">
       <a class="brand" href="/" aria-label="Ylab home"><svg viewBox="0 0 216 226" aria-hidden="true"><use href="#ymark"/></svg>Ylab</a>
       <nav aria-label="Main">
-        <a href="#evals">approach</a>
-        <a href="#sectors">focus</a>
+        <a href="#approach">approach</a>
+        <a href="#studio">studio</a>
+        <a class="opt" href="#sectors">focus</a>
         <a href="#contact">contact</a>
       </nav>
     </div>
     <div class="hero">
-      <p class="slug">Applied AI · healthcare and public institutions</p>
-      <h1>Building AI-native organizations.</h1>
+      <p class="slug">Enterprise AI deployment</p>
+      <h1>Applied AI for regulated&nbsp;industries.</h1>
       <div class="hero-row">
-        <p>We redesign how critical work gets done, then build and run the AI systems that do it.</p>
+        <p>Ylab gets AI into production inside regulated organizations. We work in your environment, measure the result against your baseline, and leave your team running it.</p>
         <a class="pill" href="#contact">Book an assessment</a>
       </div>
     </div>
@@ -145,21 +147,37 @@ h3 { font-size: clamp(21px, 1.9vw, 26px); font-weight: 400; line-height: 1.2; le
         <p class="slug">/mission/</p>
         <h2 id="mission-h">The work is changing. So should&nbsp;you.</h2>
         <div class="prose">
-          <p>Most organizations bolt AI onto old workflows. We start with the work itself: we map it with the people who do it, redesign it around what AI makes possible, and run it in production. Each engagement ends with a measured result and a team that can carry it forward.</p>
+          <p>Most companies have tried AI. Far fewer have it doing real work in production. What sits in between is deployment: data access, integrations, security reviews, and teams that have to change how they work.</p>
+          <p>That gap is the job. We pick one use case, build it inside your stack, prove it on your numbers, and then do the next one.</p>
         </div>
       </div>
       <div class="stage"><canvas id="c-portico" role="img" aria-label="A classical portico drawn in points of light, with a bright point circling it like a satellite"></canvas></div>
     </div>
   </section>
 
-  <section class="gutter" id="evals" aria-labelledby="evals-h">
+  <section class="gutter" id="how-we-work" aria-labelledby="how-h">
+    <div class="wrap chapter">
+      <div class="text">
+        <p class="slug">/how-we-work/</p>
+        <h2 id="how-h">Inside your stack, owned by your&nbsp;team.</h2>
+        <p class="lede">We work on site and in your systems, alongside your team. Every deployment covers the build and the change around it.</p>
+        <div class="items">
+          <div class="item"><h3>Engineering</h3><p>Agents, integrations and workflows built into your existing systems, connected to the data and tools your teams already use.</p></div>
+          <div class="item"><h3>Adoption</h3><p>Use cases and metrics agreed with you, teams trained, and the work redesigned so people actually use what we build.</p></div>
+          <div class="item"><h3>Handover</h3><p>Documentation, evaluations and runbooks, so your team can run and extend the system without us.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="gutter" id="approach" aria-labelledby="approach-h">
     <div class="wrap chapter">
       <div class="text">
         <p class="slug">/approach/</p>
-        <h2 id="evals-h">From assessment to&nbsp;production</h2>
-        <p class="lede">One workflow at a time, measured against your own baseline.</p>
+        <h2 id="approach-h">From first use case to&nbsp;production</h2>
+        <p class="lede">One use case at a time, measured against your own baseline.</p>
         <div class="items">
-          <div class="item"><span class="n">i.</span><h3>Assess</h3><p>Find the workflow worth changing. Two to three weeks mapping the work, the data and the baseline.</p></div>
+          <div class="item"><span class="n">i.</span><h3>Assess</h3><p>Find the use case worth deploying first. Two to three weeks on your workflows, your data and your baseline.</p></div>
           <div class="item"><span class="n">ii.</span><h3>Deploy</h3><p>Ship it with the people who use it. Six to eight weeks to a system in production, tested on your own cases.</p>
             <div class="sheet" aria-label="Sample deployment sheet">
               <div><span>task</span><span>Claims documentation review</span></div>
@@ -168,23 +186,24 @@ h3 { font-size: clamp(21px, 1.9vw, 26px); font-weight: 400; line-height: 1.2; le
               <div><span>result</span><span>[Measured]</span></div>
             </div>
           </div>
-          <div class="item"><span class="n">iii.</span><h3>Embed</h3><p>Make it how you work. Engineers stay to expand it, train teams and keep every system evaluated.</p></div>
+          <div class="item"><span class="n">iii.</span><h3>Scale</h3><p>Hand it over, then take on the next use case. We keep every system evaluated as it grows.</p></div>
         </div>
+        <p class="fee">Every stage has a fixed fee and a defined output, agreed before we start.</p>
       </div>
       <div class="stage"><canvas id="c-field" role="img" aria-label="A field of test cases drawn as points; a scanning line passes and each point lights white for pass or rust for fail"></canvas></div>
     </div>
   </section>
 
-  <section class="gutter" id="results" aria-labelledby="results-h">
+  <section class="gutter" id="studio" aria-labelledby="studio-h">
     <div class="wrap chapter">
       <div class="text">
-        <p class="slug">/results/</p>
-        <h2 id="results-h">Pay for results, not&nbsp;hours.</h2>
-        <p class="lede">Every engagement has a fixed fee, a defined output and a result we measure together. You pay for what ships, not for our time.</p>
+        <p class="slug">/studio/</p>
+        <h2 id="studio-h">Products we build and&nbsp;run</h2>
+        <p class="lede">Some problems show up in every deployment. The studio turns them into products of our own and takes them to paying customers.</p>
         <div class="items">
-          <div class="item"><h3>Fixed scope</h3><p>Each stage is priced up front against a clear output: an assessment, a system in production, a team that runs it.</p></div>
-          <div class="item"><h3>Measured against your baseline</h3><p>We agree the numbers before we start, such as cycle time, error rate or hours saved, and report against them.</p></div>
-          <div class="item"><h3>No billable hours</h3><p>If the work takes us longer than planned, that's our cost, not yours.</p></div>
+          <div class="item"><h3>Built from deployments</h3><p>Every product starts as a problem we met in production, not as a market map.</p></div>
+          <div class="item"><h3>Taken to revenue</h3><p>We ship to paying customers, not demos. A product that earns its place becomes its own company.</p></div>
+          <div class="item"><h3>Kept apart from client work</h3><p>What we build for a client belongs to the client, and we never steer a deployment toward our own products.</p></div>
         </div>
       </div>
     </div>
@@ -194,11 +213,11 @@ h3 { font-size: clamp(21px, 1.9vw, 26px); font-weight: 400; line-height: 1.2; le
     <div class="wrap chapter">
       <div class="text">
         <p class="slug">/focus/</p>
-        <h2 id="sectors-h">Where we start</h2>
+        <h2 id="sectors-h">Where we work</h2>
         <div class="items">
           <div class="item"><h3>Healthcare</h3><p>Care delivery, intake and revenue workflows for providers and the companies that serve them.</p></div>
-          <div class="item"><h3>Public institutions</h3><p>AI evaluation and procurement you can defend, on your own cases.</p></div>
-          <div class="item"><h3>Operators and investors</h3><p>An AI operating playbook for growing companies and their portfolios.</p></div>
+          <div class="item"><h3>Public sector</h3><p>Casework, permitting and service workflows for agencies and the institutions that fund them.</p></div>
+          <div class="item"><h3>Financial services</h3><p>Operations, compliance and customer workflows, for banks, insurers and the companies that serve them.</p></div>
         </div>
       </div>
       <div class="stage"><canvas id="c-rooms" role="img" aria-label="Three slowly orbiting rings of light, one for each sector"></canvas></div>
@@ -213,13 +232,13 @@ h3 { font-size: clamp(21px, 1.9vw, 26px); font-weight: 400; line-height: 1.2; le
   <div class="gutter"><div class="wrap">
     <div class="contact">
       <div>
-        <h3>Book an assessment</h3>
+        <h3>Start with one use case</h3>
         <p>Tell us which workflow costs you the most.</p>
         <a class="pill" href="mailto:hello@ylab.co?subject=Assessment">hello@ylab.co</a>
       </div>
       <div>
-        <h3>Work with us</h3>
-        <p>Building, evaluation, or an introduction.</p>
+        <h3>Build with us</h3>
+        <p>Pilot a studio product, partner on one, or make an introduction.</p>
         <a class="pill" href="mailto:hello@ylab.co?subject=Hello">Start a conversation</a>
         <p class="addr">hello@ylab.co</p>
       </div>
