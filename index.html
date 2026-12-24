@@ -84,6 +84,7 @@ h3 { font-size: clamp(21px, 1.9vw, 26px); font-weight: 400; line-height: 1.2; le
 .item { border-top: 1px solid var(--rule); padding: 20px 0 28px; }
 .item p { margin: 8px 0 0; max-width: 50ch; color: #d9dcda; font-size: 14px; }
 .item .n { font-family: var(--mono); font-size: 12px; color: var(--faint); display: block; margin-bottom: 8px; }
+.fee { margin: 22px 0 0; font-family: var(--mono); font-size: 12px; color: var(--dim); }
 .sheet { margin-top: 18px; font-family: var(--mono); font-size: 12px; color: var(--dim); border-top: 1px solid var(--rule); }
 .sheet div { display: flex; justify-content: space-between; gap: 16px; padding: 9px 0; border-bottom: 1px solid var(--rule); }
 .sheet span:last-child { color: var(--ink); text-align: right; }
@@ -154,6 +155,19 @@ h3 { font-size: clamp(21px, 1.9vw, 26px); font-weight: 400; line-height: 1.2; le
     </div>
   </section>
 
+  <section class="gutter" id="problem" aria-labelledby="problem-h">
+    <div class="wrap chapter">
+      <div class="text">
+        <p class="slug">/problem/</p>
+        <h2 id="problem-h">Everyone's using AI. Not much has&nbsp;changed.</h2>
+        <p class="lede">Your people have the tools. The pilots looked promising. But the backlog, the reporting and the long waits are still there.</p>
+        <div class="prose">
+          <p>We find the work where AI can make a real difference, rebuild it with your team, and stay until it's part of the day-to-day.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="gutter" id="advisory" aria-labelledby="advisory-h">
     <div class="wrap chapter">
       <div class="text">
@@ -172,23 +186,9 @@ h3 { font-size: clamp(21px, 1.9vw, 26px); font-weight: 400; line-height: 1.2; le
           </div>
           <div class="item"><span class="n">iii.</span><h3>Embed</h3><p>Make it how you work. Engineers stay to expand it, train teams and keep every system evaluated.</p></div>
         </div>
+        <p class="fee">Every stage has a fixed fee and a defined output, agreed before we start.</p>
       </div>
       <div class="stage"><canvas id="c-field" role="img" aria-label="A field of test cases drawn as points; a scanning line passes and each point lights white for pass or rust for fail"></canvas></div>
-    </div>
-  </section>
-
-  <section class="gutter" id="results" aria-labelledby="results-h">
-    <div class="wrap chapter">
-      <div class="text">
-        <p class="slug">/results/</p>
-        <h2 id="results-h">Pay for results, not&nbsp;hours.</h2>
-        <p class="lede">Every advisory engagement has a fixed fee, a defined output and a result we measure together. You pay for what ships, not for our time.</p>
-        <div class="items">
-          <div class="item"><h3>Fixed scope</h3><p>Each stage is priced up front against a clear output: an assessment, a system in production, a team that runs it.</p></div>
-          <div class="item"><h3>Measured against your baseline</h3><p>We agree the numbers before we start, such as cycle time, error rate or hours saved, and report against them.</p></div>
-          <div class="item"><h3>No billable hours</h3><p>If the work takes us longer than planned, that's our cost, not yours.</p></div>
-        </div>
-      </div>
     </div>
   </section>
 
